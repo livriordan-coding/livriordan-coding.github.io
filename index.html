@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Olivia Riordan | Projects</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root { color-scheme: light dark; --bg:#A3D4C8; --card:#BCE0E6; --ink:#17302a; --head:#2f5d50; --pop:#f2c14e; }
-@media (prefers-color-scheme: dark) { :root { --bg:#10211d; --card:#1a302a; --ink:#e6efea; --head:#1f463c; } }
+:root { color-scheme: light dark; --bg:#e6f4e8; --card:#fbfffb; --ink:#23422f; --head:#3f7a5a; --pop:#5f98a35; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14291e; --card:#21402f; --ink:#eaf7ec; --head:#2f6148; } }
 * { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:1.05rem/1.6 Karla, sans-serif; }
-header { background:var(--head); color:#fff; padding:4rem 1.25rem; border-bottom:8px solid var(--pop); }
+body { margin:0; background:var(--bg); color:var(--ink); font:1.05rem/1.6 Nunito, sans-serif; }
+header { background:var(--head); color:#fff; padding:4rem 1.25rem; border-bottom:8px solid var(--pop); border-radius:0 0 40px 40px; text-align:center; }
 header div, main, footer { max-width:60rem; margin:auto; }
-h1, h2, h3 { font-family:'Bricolage Grotesque', sans-serif; line-height:1.15; margin:0 0 .5rem; }
-h1 { font-size:clamp(2.5rem, 9vw, 5rem); font-weight:800; }
+h1, h2, h3 { font-family:Fraunces, Georgia, serif; line-height:1.15; margin:0 0 .5rem; }
+main h2 { text-align:center; }
+h1 { font-size:clamp(2.5rem, 9vw, 5rem); font-weight:600; }
 main, footer { padding:2.5rem 1.25rem; }
 .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap:1.5rem; }
-article { background:var(--card); border-radius:6px; overflow:hidden; }
+article { background:var(--card); border-radius:22px; overflow:hidden; }
 article:first-child { grid-column:1 / -1; }
 article img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#9db8aa; color:#17302a; }
 article div { padding:1.25rem; }
@@ -26,7 +27,7 @@ a { color:inherit; text-decoration-color:var(--pop); text-decoration-thickness:3
 <body>
 <header><div>
   <h1>Olivia Riordan</h1>
-  <p>I'm an IT (Software Technology) and Business Analytics graduate from Macquarie University who enjoys writing code and working through problems until they make sense. I love learning, whether that's a new programming language or a better way to explain an idea to a student. I work well both in a team and on my own, I'm not afraid to ask for help, and I always do my best to produce quality work. I want to make a real difference by building things that are useful and make people's lives easier.</p>
+  <p>I’m an IT (Software Technology) and Business Analytics graduate from Macquarie University who enjoys writing code and working through problems until they make sense. I love learning, whether that’s a new programming language or a better way to explain an idea to a student. I work well both in a team and on my own, I’m not afraid to ask for help, and I always do my best to produce quality work. I want to make a real difference by building things that are useful and make people’s lives easier.</p>
 </div></header>
 <main>
   <h2>Projects</h2>
@@ -38,23 +39,23 @@ a { color:inherit; text-decoration-color:var(--pop); text-decoration-thickness:3
     </article>
     <article>
       <img src="scheduler.png" alt="Screenshot of the task scheduler">
-      <div><h3>Task scheduler</h3><p>A Python algorithms that worked with an API to schedule tasks, prioritising efficiency with minimal compromise to other metrics including cost and resource utilization.</p></div>
+      <div><h3>Task scheduler</h3><p>Python algorithms that worked with an API to schedule tasks, prioritising efficiency with minimal compromise to other metrics including cost and resource utilisation.</p></div>
     </article>
     <article>
       <img src="spells.png" alt="Screenshot of the spell management system">
-      <div><h3>A spell management system</h3><p>Built in Java to learn and unlearn spells based on pre-requisite spells and text commands</p></div>
+      <div><h3>Spell management system</h3><p>Built in Java to learn and unlearn spells based on prerequisite spells and text commands.</p></div>
     </article>
     <article>
       <img src="river.png" alt="Screenshot of the river system model">
-      <div><h3>River system model</h3><p>A river system modelled in Lox to determine how much water is in each river 10 days after rain, with customizable catchment areas, time for water to move into the rivers, dams and dam capacity.</p></div>
+      <div><h3>River system model</h3><p>A river system modelled in Lox to determine how much water is in each river 10 days after rain, with customisable catchment areas, time for water to move into the rivers, dams and dam capacity.</p></div>
     </article>
     <article>
       <img src="opengl.png" alt="Screenshot of an OpenGL scene">
-      <div><h3>OpenGL scenes</h3><p>Small 3D scene of a boat that can exist in night, normal, wireframe and uv mode.</p></div>
+      <div><h3>OpenGL scenes</h3><p>A small 3D scene of a boat that can be viewed in night, normal, wireframe and UV modes.</p></div>
     </article>
     <article>
       <img src="data.png" alt="Chart from the data analysis project">
-      <div><h3>Data analysis</h3><p>A data dashboard made over a 3 month group project exploring co-operatives and mutuals that was presented to a member of BCCM.</p></div>
+      <div><h3>Data analysis</h3><p>A data dashboard made over a 3 month group project exploring co-operatives and mutuals, presented to a member of the BCCM.</p></div>
     </article>
   </div>
 </main>
