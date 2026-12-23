@@ -1,18 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Olivia Riordan | Projects</title>
-  <style>
-    body { font-family: sans-serif; max-width: 40rem; margin: auto; padding: 1rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olivia Riordan | Projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: light dark; --bg:#eef3f0; --card:#fff; --ink:#17302a; --head:#2f5d50; --pop:#f2c14e; }
+@media (prefers-color-scheme: dark) { :root { --bg:#10211d; --card:#1a302a; --ink:#e6efea; --head:#1f463c; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1.05rem/1.6 Karla, sans-serif; }
+header { background:var(--head); color:#fff; padding:4rem 1.25rem; border-bottom:8px solid var(--pop); }
+header div, main, footer { max-width:60rem; margin:auto; }
+h1, h2, h3 { font-family:'Bricolage Grotesque', sans-serif; line-height:1.15; margin:0 0 .5rem; }
+h1 { font-size:clamp(2.5rem, 9vw, 5rem); font-weight:800; }
+main, footer { padding:2.5rem 1.25rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap:1.5rem; }
+article { background:var(--card); border-radius:6px; overflow:hidden; }
+article:first-child { grid-column:1 / -1; }
+article img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#9db8aa; color:#17302a; }
+article div { padding:1.25rem; }
+a { color:inherit; text-decoration-color:var(--pop); text-decoration-thickness:3px; }
+</style>
 </head>
 <body>
+<header><div>
   <h1>Olivia Riordan</h1>
-  <p>IT and Business Analytics, Macquarie University</p>
-  <h2>Speed-running game</h2>
-  <p>Co-designed in Unity and C#.</p>
-  <a href="https://t0rexx.itch.io/gdt2-o-submit">Play it</a>
+  <p>Bachelors of IT (Software Technology) and Business Analytics, Macquarie University. I love to learn and build programs. I hope to find a company that will allow me to make a difference in its customers or end user's lives. Here are some things I’ve built.</p>
+</div></header>
+<main>
+  <h2>Projects</h2>
+  <div class="grid">
+    <article>
+      <img src="game.png" alt="Screenshot of the speed-running game">
+      <div><h3>Speed-running game</h3><p>A short speed runner I co-designed and built in Unity with C#.</p>
+      <a href="https://t0rexx.itch.io/gdt2-o-submit">Play the game</a></div>
+    </article>
+    <article>
+      <img src="scheduler.png" alt="Screenshot of the task scheduler">
+      <div><h3>Task scheduler</h3><p>A Python algorithms that worked with an API to schedule tasks, prioritising .</p></div>
+    </article>
+    <article>
+      <img src="spells.png" alt="Screenshot of the spell management system">
+      <div><h3>Spell management system</h3><p>Built in Java to </p></div>
+    </article>
+    <article>
+      <img src="river.png" alt="Screenshot of the river system model">
+      <div><h3>River system model</h3><p>A river system modelled in Lox.</p></div>
+    </article>
+    <article>
+      <img src="opengl.png" alt="Screenshot of an OpenGL scene">
+      <div><h3>OpenGL scenes</h3><p>Small 3D scenes.</p></div>
+    </article>
+    <article>
+      <img src="data.png" alt="Chart from the data analysis project">
+      <div><h3>Data analysis</h3><p>Exploring data and training models in R and Python.</p></div>
+    </article>
+  </div>
+</main>
+<footer><a href="mailto:olivia.riordan@icloud.com">Email me</a></footer>
 </body>
 </html>
