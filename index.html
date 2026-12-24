@@ -21,9 +21,10 @@ main, footer { padding:2.5rem 1.25rem; }
 article { background:var(--card); border-radius:22px; overflow:hidden; }
 article img { display:block; width:100%; aspect-ratio:1/1; object-fit:contain; background:var(--card); }
 article div { padding:1.25rem; }
-article:first-child { grid-column:1 / -1; display:grid; grid-template-columns:1fr 1fr; align-items:center; border:4px solid var(--pop); }
+article:first-child { grid-column:1 / -1; }
+article:first-child img { aspect-ratio:16/9; }
 article:last-child:nth-child(even) { grid-column:1 / -1; justify-self:center; width:calc(50% - .75rem); }
-@media (max-width:600px) { article:first-child { grid-template-columns:1fr; } article:last-child:nth-child(even) { width:100%; } }
+@media (max-width:600px) { article:last-child:nth-child(even) { width:100%; } }
 a { color:inherit; text-decoration-color:var(--pop); text-decoration-thickness:3px; }
 </style>
 </head>
