@@ -16,11 +16,14 @@ h1, h2, h3 { font-family:Fraunces, Georgia, serif; line-height:1.15; margin:0 0 
 main h2 { text-align:center; }
 h1 { font-size:clamp(2.5rem, 9vw, 5rem); font-weight:600; }
 main, footer { padding:2.5rem 1.25rem; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap:1.5rem; }
+.grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:1.5rem; }
+@media (max-width:600px) { .grid { grid-template-columns:1fr; } }
 article { background:var(--card); border-radius:22px; overflow:hidden; }
-article:first-child { grid-column:1 / -1; }
-article img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#9db8aa; color:#17302a; }
+article img { display:block; width:100%; aspect-ratio:1/1; object-fit:contain; background:var(--card); }
 article div { padding:1.25rem; }
+article:first-child { grid-column:1 / -1; display:grid; grid-template-columns:1fr 1fr; align-items:center; border:4px solid var(--pop); }
+article:last-child:nth-child(even) { grid-column:1 / -1; justify-self:center; width:calc(50% - .75rem); }
+@media (max-width:600px) { article:first-child { grid-template-columns:1fr; } article:last-child:nth-child(even) { width:100%; } }
 a { color:inherit; text-decoration-color:var(--pop); text-decoration-thickness:3px; }
 </style>
 </head>
